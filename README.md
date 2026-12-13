@@ -136,67 +136,75 @@ Here are the repositories I maintain or contribute to:
 | 🥈 | **[iparq](https://github.com/MiguelElGallo/iparq)** | 25 | Inspect Parquet metadata encodings | `pyarrow` `pydantic` `rich` `typer` | - | 📊 |
 | 🥉 | **[modelando](https://github.com/MiguelElGallo/modelando)** | 11 | Data modeling educational materials | - | - | 📊 |
 | 04 | **[api-elt](https://github.com/MiguelElGallo/api-elt)** | 9 | ELT pipeline data ingestion | `dlt` `python-dotenv` | - | 📊 |
-| 05 | **[azquack](https://github.com/MiguelElGallo/azquack)** | 6 | DuckDB Quack protocol Azure | `duckdb` | Blob Storage, Container Apps | 📊 |
-| 06 | **[snowflake-semantic-view-skill](https://github.com/MiguelElGallo/snowflake-semantic-view-skill)** | 6 | Snowflake semantic view skill | - | - | 📊 |
-| 07 | **[FastAPI-in-Snowflake](https://github.com/MiguelElGallo/FastAPI-in-Snowflake)** | 4 | FastAPI in Snowflake containers | `fastapi` `snowflake-connector-python` `uvicorn` | - | 📊 |
+| 05 | **[snowflake-semantic-view-skill](https://github.com/MiguelElGallo/snowflake-semantic-view-skill)** | 7 | Snowflake semantic view skill | - | - | - |
+| 06 | **[azquack](https://github.com/MiguelElGallo/azquack)** | 6 | DuckDB Quack protocol Azure | `duckdb` | Blob Storage, Container Apps | 📊 |
+| 07 | **[FastAPI-in-Snowflake](https://github.com/MiguelElGallo/FastAPI-in-Snowflake)** | 4 | FastAPI in Snowflake containers | `fastapi` `snowflake-connector-python` `uvicorn` | - | - |
 | 08 | **[SynapseApacheIceBergExperiment](https://github.com/MiguelElGallo/SynapseApacheIceBergExperiment)** | 4 | Apache Iceberg on Synapse Spark | - | Synapse Analytics | 📊 |
 | 09 | **[evsnow](https://github.com/MiguelElGallo/evsnow)** | 3 | Event Hubs to Snowflake streaming | `azure-eventhub` `azure-identity` `snowflake-connector-python` | Event Hubs | 📊 |
-| 10 | **[simple-streamlit-azd](https://github.com/MiguelElGallo/simple-streamlit-azd)** | 3 | Streamlit on Azure App Service | `streamlit` `pandas` `numpy` | App Service | 📊 |
-| 11 | **[sensormatrix](https://github.com/MiguelElGallo/sensormatrix)** | 1 | ESP32 sensor testing framework | `pydantic` `pyserial` `typer` | - | 📊 |
-| 12 | **[snapshottest](https://github.com/MiguelElGallo/snapshottest)** | 1 | Inline snapshot testing demo | `httpx` `inline-snapshot` `typer` | - | - |
-| 13 | **[ragsql](https://github.com/MiguelElGallo/ragsql)** | 1 | RAG-powered SQL queries | `langchain` `openai` `snowflake-connector-python` | - | 📊 🤖 |
-| 14 | **[snowflake-timeseries](https://github.com/MiguelElGallo/snowflake-timeseries)** | - | Sensor time-series Snowflake | - | - | 📊 |
-| 15 | **[md-to-pdf](https://github.com/MiguelElGallo/md-to-pdf)** | - | Markdown to PDF converter | - | - | - |
-| 16 | **[snow_analytical_search](https://github.com/MiguelElGallo/snow_analytical_search)** | - | Snowflake Analytical Search | `snowflake-connector-python` | - | 📊 |
-| 17 | **[azure-ducklake-quack](https://github.com/MiguelElGallo/azure-ducklake-quack)** | - | Azure DuckLake Entra routing | - | Container Apps, PostgreSQL | 📊 |
-| 18 | **[docdr](https://github.com/MiguelElGallo/docdr)** | - | Documentation doctor skill | - | - | 🤖 |
-| 19 | **[api-test-pilot](https://github.com/MiguelElGallo/api-test-pilot)** | - | Contract-driven API testing | `httpx` `jsonschema` `pydantic` `typer` | - | 🤖 |
-| 20 | **[SnowKumo](https://github.com/MiguelElGallo/SnowKumo)** | - | NVIDIA Kumo Snowflake experiment | `pandas` `matplotlib` `nbformat` `ipython` | - | 📊 🤖 |
-| 21 | **[dbtsnow](https://github.com/MiguelElGallo/dbtsnow)** | - | Native dbt v2.0 in Snowflake | `PyYAML` | - | 📊 |
-| 22 | **[skill-metric-view-dbr](https://github.com/MiguelElGallo/skill-metric-view-dbr)** | - | Databricks metric view skill | - | - | 📊 🤖 |
-| 23 | **[Monty](https://github.com/MiguelElGallo/Monty)** | - | Pydantic Monty exploration | - | - | - |
-| 24 | **[pythonprs](https://github.com/MiguelElGallo/pythonprs)** | - | Python code tools collection | - | - | - |
-| 25 | **[homebrew-iparq](https://github.com/MiguelElGallo/homebrew-iparq)** | - | Homebrew iparq tap | - | - | - |
-| 26 | **[agent-plugin-forge](https://github.com/MiguelElGallo/agent-plugin-forge)** | - | Agent Skills to Plugins | `jsonschema` `pydantic` `pyyaml` | - | 🤖 |
-| 27 | **[HelloJev](https://github.com/MiguelElGallo/HelloJev)** | - | Pipeline failure decisions | - | - | 📊 🤖 |
-| 28 | **[RioArriba](https://github.com/MiguelElGallo/RioArriba)** | - | River shooter arcade game | - | - | - |
-| 29 | **[st](https://github.com/MiguelElGallo/st)** | - | Token saver for repositories | - | - | 🤖 |
-| 30 | **[dbtobsb](https://github.com/MiguelElGallo/dbtobsb)** | - | dbt Core Databricks observability | - | - | 📊 |
-| 31 | **[Modelando2025](https://github.com/MiguelElGallo/Modelando2025)** | - | Data modeling 2025 materials | `mkdocs-material` | - | 📊 |
-| 32 | **[bricksgdpr](https://github.com/MiguelElGallo/bricksgdpr)** | - | Databricks dbt GDPR demo | `dbt-core` `dbt-databricks` | - | 📊 |
-| 33 | **[evbricks](https://github.com/MiguelElGallo/evbricks)** | - | Event Hubs Databricks streaming | `azure-eventhub` `azure-identity` `databricks-zerobus-ingest-sdk` | Event Hubs | 📊 |
-| 34 | **[bricks-cli](https://github.com/MiguelElGallo/bricks-cli)** | - | dbt on Databricks CLI | - | - | 📊 |
-| 35 | **[codemode](https://github.com/MiguelElGallo/codemode)** | - | Code Mode vs MCP comparison | `mcp` `pydantic` | - | 🤖 |
-| 36 | **[neoquack](https://github.com/MiguelElGallo/neoquack)** | - | DuckDB Quack free tiers | `duckdb` `fastapi` `httpx` `psycopg` | - | 📊 |
-| 37 | **[SnowflakeCortexCLI](https://github.com/MiguelElGallo/SnowflakeCortexCLI)** | - | Snowflake Cortex CLI security | - | - | 📊 🤖 |
-| 38 | **[snowdag](https://github.com/MiguelElGallo/snowdag)** | - | Airflow dbt Snowflake containers | - | - | 📊 |
-| 39 | **[fastapi-free](https://github.com/MiguelElGallo/fastapi-free)** | - | FastAPI free-threading benchmark | `fastapi` `prometheus-client` `uvicorn` | - | - |
-| 40 | **[ir-support-site](https://github.com/MiguelElGallo/ir-support-site)** | - | iOS app support pages | - | - | - |
-| 41 | **[snow_iceberg_snowstorage](https://github.com/MiguelElGallo/snow_iceberg_snowstorage)** | - | Snowflake Iceberg DuckDB | - | - | 📊 |
-| 42 | **[snowmcpaz](https://github.com/MiguelElGallo/snowmcpaz)** | - | Snowflake MCP Azure auth | - | - | 📊 🤖 |
-| 43 | **[jwtaztoken](https://github.com/MiguelElGallo/jwtaztoken)** | - | Azure JWT token inspector | `cryptography` `httpx` `pyjwt` `typer` | - | - |
-| 44 | **[dlthubarrow](https://github.com/MiguelElGallo/dlthubarrow)** | - | dlt Arrow on Azure | `dlt` `pyarrow` `snowflake-connector-python` | Container Apps, Key Vault | 📊 |
-| 45 | **[snowdcm](https://github.com/MiguelElGallo/snowdcm)** | - | Snowflake DCM objects | - | - | 📊 |
-| 46 | **[dlthubsnow](https://github.com/MiguelElGallo/dlthubsnow)** | - | dlt in Snowflake containers | `dlt` `requests` | - | 📊 |
-| 47 | **[Arrow_as_source](https://github.com/MiguelElGallo/Arrow_as_source)** | - | Arrow universal dataset | `arrow` `duckdb` `polars` `pyarrow` | - | 📊 |
-| 48 | **[ghs](https://github.com/MiguelElGallo/ghs)** | - | Sync env with GitHub variables | `pydantic` `python-dotenv` `typer` | - | - |
-| 49 | **[myfirstmcp-openai](https://github.com/MiguelElGallo/myfirstmcp-openai)** | - | FastMCP Azure App Service | `gunicorn` `mcp` `uvicorn` | App Service | 🤖 |
-| 50 | **[CallAPIfromLLM](https://github.com/MiguelElGallo/CallAPIfromLLM)** | - | LLM API calling demo | - | - | 🤖 |
-| 51 | **[snowtofu](https://github.com/MiguelElGallo/snowtofu)** | - | Snowflake OpenTofu IaC | - | Storage Account | 📊 |
-| 52 | **[simple-fastapi-snow-azd](https://github.com/MiguelElGallo/simple-fastapi-snow-azd)** | - | FastAPI Snowflake Functions | `fastapi` `snowflake-sqlalchemy` | Functions | 📊 |
-| 53 | **[embeddindataengineering](https://github.com/MiguelElGallo/embeddindataengineering)** | - | OpenAI embeddings Fabric | - | - | 📊 🤖 |
-| 54 | **[mycv](https://github.com/MiguelElGallo/mycv)** | - | Personal CV repository | - | - | - |
-| 55 | **[dltHub-teesting](https://github.com/MiguelElGallo/dltHub-teesting)** | - | dltHub pytest testing | `dlt` `duckdb` `mypy` `pytest` | - | 📊 |
-| 56 | **[ChartToMD](https://github.com/MiguelElGallo/ChartToMD)** | - | Chart to markdown RAG | `aiohttp` `azure-identity` `pydantic` `typer` | - | 🤖 |
-| 57 | **[SnowCLI](https://github.com/MiguelElGallo/SnowCLI)** | - | Snowflake CLI GitHub Actions | - | - | 📊 |
-| 58 | **[rag-graph](https://github.com/MiguelElGallo/rag-graph)** | - | Graph RAG approaches | - | - | 🤖 |
-| 59 | **[opeanai-rag-test](https://github.com/MiguelElGallo/opeanai-rag-test)** | - | OpenAI RAG Spanish documents | `openai` `python-dotenv` | - | 🤖 |
-| 60 | **[ragvectordb](https://github.com/MiguelElGallo/ragvectordb)** | - | Multiple vector databases RAG | - | AI Search | 📊 🤖 |
-| 61 | **[azdcodespaces](https://github.com/MiguelElGallo/azdcodespaces)** | - | AZD in Codespaces | - | - | - |
-| 62 | **[azureaisearch](https://github.com/MiguelElGallo/azureaisearch)** | - | Azure AI Search embeddings | - | AI Search | 🤖 |
-| 63 | **[azopenai_adx](https://github.com/MiguelElGallo/azopenai_adx)** | - | Data Explorer embeddings | - | Data Explorer | 📊 🤖 |
-| 64 | **[semker](https://github.com/MiguelElGallo/semker)** | - | Semantic Kernel examples | `semantic-kernel` | - | 🤖 |
-| 65 | **[dvsat](https://github.com/MiguelElGallo/dvsat)** | - | Data Vault satellite demo | - | - | 📊 |
-| 66 | **[JoinOrAssociation](https://github.com/MiguelElGallo/JoinOrAssociation)** | - | BI tool fan trap handling | - | - | 📊 |
+| 10 | **[simple-streamlit-azd](https://github.com/MiguelElGallo/simple-streamlit-azd)** | 3 | Streamlit on Azure App Service | `streamlit` `pandas` `numpy` | App Service | - |
+| 11 | **[md-to-pdf](https://github.com/MiguelElGallo/md-to-pdf)** | 1 | Markdown to PDF converter | - | - | - |
+| 12 | **[sensormatrix](https://github.com/MiguelElGallo/sensormatrix)** | 1 | ESP32 sensor testing framework | `pydantic` `pyserial` `typer` | - | - |
+| 13 | **[snapshottest](https://github.com/MiguelElGallo/snapshottest)** | 1 | Inline snapshot testing demo | `httpx` `typer` | - | - |
+| 14 | **[ragsql](https://github.com/MiguelElGallo/ragsql)** | 1 | RAG-powered SQL queries | `langchain` `openai` `snowflake-connector-python` | - | 📊 🤖 |
+| 15 | **[mpzf](https://github.com/MiguelElGallo/mpzf)** | - | SAP ADSO for dbt Snowflake | - | - | 📊 |
+| 16 | **[st](https://github.com/MiguelElGallo/st)** | - | Token saver for repositories | - | - | 🤖 |
+| 17 | **[snowflake-auditable-crud](https://github.com/MiguelElGallo/snowflake-auditable-crud)** | - | Snowflake preview and audit | `pandas` `pillow` `snowflake-snowpark-python` `sqlglot` `streamlit` | - | 📊 |
+| 18 | **[SnowFastAPI](https://github.com/MiguelElGallo/SnowFastAPI)** | - | Serve Snowflake data FastAPI | `fastapi` `pydantic` `snowflake-connector-python` `uvicorn` | - | 📊 |
+| 19 | **[snow-adf](https://github.com/MiguelElGallo/snow-adf)** | - | Call Azure Data Factory Snowflake | - | Data Factory | - |
+| 20 | **[ossie-powerbi-snowflake-example](https://github.com/MiguelElGallo/ossie-powerbi-snowflake-example)** | - | Ossie Snowflake Power BI | `snowflake-connector-python` `PyYAML` | - | 📊 |
+| 21 | **[homebrew-iparq](https://github.com/MiguelElGallo/homebrew-iparq)** | - | Homebrew iparq tap | - | - | - |
+| 22 | **[neoquack](https://github.com/MiguelElGallo/neoquack)** | - | DuckDB Quack free tiers | `duckdb` `fastapi` `httpx` `psycopg` | - | 📊 |
+| 23 | **[mallard-data-explorer](https://github.com/MiguelElGallo/mallard-data-explorer)** | - | DuckDB-Wasm data explorer | `cryptography` `fastapi` `httpx` `pydantic` | - | 📊 🤖 |
+| 24 | **[Snow_WIF_PBI](https://github.com/MiguelElGallo/Snow_WIF_PBI)** | - | Snowflake Power BI federation | - | - | - |
+| 25 | **[Citadel](https://github.com/MiguelElGallo/Citadel)** | - | Citadel blueprint explorer | - | - | - |
+| 26 | **[snowflake-timeseries](https://github.com/MiguelElGallo/snowflake-timeseries)** | - | Sensor time-series Snowflake | - | - | 📊 |
+| 27 | **[snow_analytical_search](https://github.com/MiguelElGallo/snow_analytical_search)** | - | Snowflake Analytical Search | `snowflake-connector-python` | - | 📊 |
+| 28 | **[azure-ducklake-quack](https://github.com/MiguelElGallo/azure-ducklake-quack)** | - | Azure DuckLake Entra routing | - | Container Apps, PostgreSQL | 📊 |
+| 29 | **[docdr](https://github.com/MiguelElGallo/docdr)** | - | Documentation doctor skill | - | - | 🤖 |
+| 30 | **[api-test-pilot](https://github.com/MiguelElGallo/api-test-pilot)** | - | Contract-driven API testing | `httpx` `jsonschema` `pydantic` `typer` | - | 🤖 |
+| 31 | **[SnowKumo](https://github.com/MiguelElGallo/SnowKumo)** | - | NVIDIA Kumo Snowflake | `pandas` `matplotlib` `ipython` | - | 📊 🤖 |
+| 32 | **[dbtsnow](https://github.com/MiguelElGallo/dbtsnow)** | - | Native dbt v2.0 Snowflake | `PyYAML` | - | 📊 |
+| 33 | **[skill-metric-view-dbr](https://github.com/MiguelElGallo/skill-metric-view-dbr)** | - | Databricks metric view skill | - | - | 📊 🤖 |
+| 34 | **[Monty](https://github.com/MiguelElGallo/Monty)** | - | Pydantic Monty exploration | - | - | - |
+| 35 | **[pythonprs](https://github.com/MiguelElGallo/pythonprs)** | - | Python code tools collection | - | - | - |
+| 36 | **[agent-plugin-forge](https://github.com/MiguelElGallo/agent-plugin-forge)** | - | Agent Skills to Plugins | `jsonschema` `pydantic` `pyyaml` `typer` | - | 🤖 |
+| 37 | **[HelloJev](https://github.com/MiguelElGallo/HelloJev)** | - | Pipeline failure decisions | - | - | 📊 🤖 |
+| 38 | **[RioArriba](https://github.com/MiguelElGallo/RioArriba)** | - | River shooter arcade game | - | - | - |
+| 39 | **[dbtobsb](https://github.com/MiguelElGallo/dbtobsb)** | - | dbt Core Databricks observability | - | - | 📊 |
+| 40 | **[Modelando2025](https://github.com/MiguelElGallo/Modelando2025)** | - | Data modeling 2025 materials | `mkdocs-material` | - | 📊 |
+| 41 | **[bricksgdpr](https://github.com/MiguelElGallo/bricksgdpr)** | - | Databricks dbt GDPR demo | `dbt-core` `dbt-databricks` | - | 📊 |
+| 42 | **[evbricks](https://github.com/MiguelElGallo/evbricks)** | - | Event Hubs Databricks streaming | `aiohttp` `azure-eventhub` `azure-identity` `databricks-zerobus-ingest-sdk` | Event Hubs | 📊 |
+| 43 | **[bricks-cli](https://github.com/MiguelElGallo/bricks-cli)** | - | dbt on Databricks CLI | - | - | 📊 |
+| 44 | **[codemode](https://github.com/MiguelElGallo/codemode)** | - | Code Mode vs MCP comparison | `mcp` `pydantic` | - | 🤖 |
+| 45 | **[SnowflakeCortexCLI](https://github.com/MiguelElGallo/SnowflakeCortexCLI)** | - | Snowflake Cortex CLI security | - | - | 📊 🤖 |
+| 46 | **[snowdag](https://github.com/MiguelElGallo/snowdag)** | - | Airflow dbt Snowflake containers | - | - | 📊 |
+| 47 | **[fastapi-free](https://github.com/MiguelElGallo/fastapi-free)** | - | FastAPI free-threading benchmark | `fastapi` `prometheus-client` `uvicorn` | - | - |
+| 48 | **[ir-support-site](https://github.com/MiguelElGallo/ir-support-site)** | - | iOS app support pages | - | - | - |
+| 49 | **[snow_iceberg_snowstorage](https://github.com/MiguelElGallo/snow_iceberg_snowstorage)** | - | Snowflake Iceberg DuckDB | - | - | 📊 |
+| 50 | **[snowmcpaz](https://github.com/MiguelElGallo/snowmcpaz)** | - | Snowflake MCP Azure auth | - | - | 📊 🤖 |
+| 51 | **[jwtaztoken](https://github.com/MiguelElGallo/jwtaztoken)** | - | Azure JWT token inspector | `cryptography` `httpx` `pyjwt` `typer` | - | - |
+| 52 | **[dlthubarrow](https://github.com/MiguelElGallo/dlthubarrow)** | - | dlt Arrow on Azure | `dlt` `pyarrow` `snowflake-connector-python` | Container Apps, Key Vault | 📊 |
+| 53 | **[snowdcm](https://github.com/MiguelElGallo/snowdcm)** | - | Snowflake DCM objects | - | - | 📊 |
+| 54 | **[dlthubsnow](https://github.com/MiguelElGallo/dlthubsnow)** | - | dlt in Snowflake containers | `dlt` `requests` | - | 📊 |
+| 55 | **[Arrow_as_source](https://github.com/MiguelElGallo/Arrow_as_source)** | - | Arrow universal dataset | `arrow` `duckdb` `polars` `pyarrow` | - | 📊 |
+| 56 | **[ghs](https://github.com/MiguelElGallo/ghs)** | - | Sync env with GitHub variables | `pydantic` `python-dotenv` `typer` | - | - |
+| 57 | **[myfirstmcp-openai](https://github.com/MiguelElGallo/myfirstmcp-openai)** | - | FastMCP Azure App Service | `gunicorn` `mcp` `uvicorn` | App Service | 🤖 |
+| 58 | **[CallAPIfromLLM](https://github.com/MiguelElGallo/CallAPIfromLLM)** | - | LLM API calling demo | - | - | 🤖 |
+| 59 | **[snowtofu](https://github.com/MiguelElGallo/snowtofu)** | - | Snowflake OpenTofu IaC | - | Storage Account | 📊 |
+| 60 | **[simple-fastapi-snow-azd](https://github.com/MiguelElGallo/simple-fastapi-snow-azd)** | - | FastAPI Snowflake Functions | `fastapi` `snowflake-sqlalchemy` | Functions | 📊 |
+| 61 | **[embeddindataengineering](https://github.com/MiguelElGallo/embeddindataengineering)** | - | OpenAI embeddings Fabric | - | - | 📊 🤖 |
+| 62 | **[mycv](https://github.com/MiguelElGallo/mycv)** | - | Personal CV repository | - | - | - |
+| 63 | **[dltHub-teesting](https://github.com/MiguelElGallo/dltHub-teesting)** | - | dltHub pytest testing | `dlt` `duckdb` `mypy` `pytest` | - | 📊 |
+| 64 | **[ChartToMD](https://github.com/MiguelElGallo/ChartToMD)** | - | Chart to markdown RAG | `aiohttp` `azure-identity` `pydantic` `typer` | - | 🤖 |
+| 65 | **[SnowCLI](https://github.com/MiguelElGallo/SnowCLI)** | - | Snowflake CLI GitHub Actions | - | - | 📊 |
+| 66 | **[rag-graph](https://github.com/MiguelElGallo/rag-graph)** | - | Graph RAG approaches | - | - | 🤖 |
+| 67 | **[opeanai-rag-test](https://github.com/MiguelElGallo/opeanai-rag-test)** | - | OpenAI RAG Spanish docs | `openai` `python-dotenv` | - | 🤖 |
+| 68 | **[ragvectordb](https://github.com/MiguelElGallo/ragvectordb)** | - | Multiple vector databases RAG | - | AI Search | 📊 🤖 |
+| 69 | **[azdcodespaces](https://github.com/MiguelElGallo/azdcodespaces)** | - | AZD in Codespaces | - | - | - |
+| 70 | **[azureaisearch](https://github.com/MiguelElGallo/azureaisearch)** | - | Azure AI Search embeddings | - | AI Search | 🤖 |
+| 71 | **[azopenai_adx](https://github.com/MiguelElGallo/azopenai_adx)** | - | Data Explorer embeddings | - | Data Explorer | 📊 🤖 |
+| 72 | **[semker](https://github.com/MiguelElGallo/semker)** | - | Semantic Kernel examples | `semantic-kernel` | - | 🤖 |
+| 73 | **[dvsat](https://github.com/MiguelElGallo/dvsat)** | - | Data Vault satellite demo | - | - | 📊 |
+| 74 | **[JoinOrAssociation](https://github.com/MiguelElGallo/JoinOrAssociation)** | - | BI tool fan trap handling | - | - | 📊 |
 
-_💾 Last saved: 2026-11-08_
+_💾 Last saved: 2026-12-13_
