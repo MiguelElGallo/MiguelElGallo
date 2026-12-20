@@ -206,5 +206,6 @@ Here are the repositories I maintain or contribute to:
 | 72 | **[semker](https://github.com/MiguelElGallo/semker)** | - | Semantic Kernel examples | `semantic-kernel` | - | 🤖 |
 | 73 | **[dvsat](https://github.com/MiguelElGallo/dvsat)** | - | Data Vault satellite demo | - | - | 📊 |
 | 74 | **[JoinOrAssociation](https://github.com/MiguelElGallo/JoinOrAssociation)** | - | BI tool fan trap handling | - | - | 📊 |
+| 75 | **[enterprise-graphs](https://github.com/MiguelElGallo/enterprise-graphs)** | - | Enterprise ontologies guide | `duckdb` `rdflib` `pyshacl` `owlrl` `networkx` | - | - |
 
-_💾 Last saved: 2026-12-13_
+_💾 Last saved: 2026-12-20_
